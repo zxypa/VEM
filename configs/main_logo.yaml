@@ -1,0 +1,9 @@
+seed: 42
+protocol: same-subset-balanced-logo
+label_column: label
+generator_column: source_model
+identity_columns: [subset, source_model, filename]
+alphas: [0.3, 0.5, 0.7, 0.9, 1.0]
+hard_real_strength: 1.0
+balanced_seeds: 5
+

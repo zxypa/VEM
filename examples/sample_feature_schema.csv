@@ -1,0 +1,14 @@
+subset,source_model,filename,label,dataset,stall_tail,spatial_tail,temporal_tail,hrs_mid_005,conf_safe,d3_safe,descriptor_mean,relation_score
+real,real,synthetic_real_001.mp4,0,toy,0.10,0.12,0.09,0.15,0.12,0.11,0.20,0.08
+real,real,synthetic_real_002.mp4,0,toy,0.18,0.17,0.19,0.20,0.16,0.21,0.24,0.13
+real,real,synthetic_real_003.mp4,0,toy,0.25,0.22,0.27,0.30,0.24,0.26,0.29,0.19
+real,real,synthetic_real_004.mp4,0,toy,0.35,0.31,0.38,0.33,0.30,0.36,0.34,0.28
+fake,generator_a,synthetic_fake_a01.mp4,1,toy,0.78,0.81,0.74,0.70,0.76,0.72,0.68,0.79
+fake,generator_a,synthetic_fake_a02.mp4,1,toy,0.69,0.73,0.65,0.66,0.71,0.67,0.64,0.70
+fake,generator_a,synthetic_fake_a03.mp4,1,toy,0.85,0.88,0.80,0.77,0.83,0.79,0.74,0.86
+fake,generator_a,synthetic_fake_a04.mp4,1,toy,0.62,0.67,0.59,0.61,0.64,0.60,0.58,0.65
+fake,generator_b,synthetic_fake_b01.mp4,1,toy,0.74,0.76,0.71,0.68,0.73,0.70,0.66,0.75
+fake,generator_b,synthetic_fake_b02.mp4,1,toy,0.81,0.84,0.77,0.75,0.80,0.76,0.72,0.82
+fake,generator_b,synthetic_fake_b03.mp4,1,toy,0.65,0.69,0.61,0.63,0.67,0.62,0.60,0.68
+fake,generator_b,synthetic_fake_b04.mp4,1,toy,0.72,0.75,0.68,0.69,0.70,0.66,0.65,0.73
+

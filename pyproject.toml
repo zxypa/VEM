@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vem-aigv-detection"
+version = "0.1.0"
+description = "Source-generator-guided video evidence modeling for AI-generated video detection"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [
+  {name = "Xiangyuan Zhu", email = "hnpacv@163.com"}
+]
+keywords = [
+  "AI-generated video detection",
+  "video evidence modeling",
+  "source-generator generalization",
+  "leave-one-generator-out"
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+dependencies = [
+  "numpy>=1.24,<3",
+  "pandas>=1.5,<4",
+  "scikit-learn>=1.2,<2",
+  "scipy>=1.10,<2",
+  "joblib>=1.2,<2",
+  "PyYAML>=6,<7"
+]
+
+[project.urls]
+Repository = "https://github.com/zxypa/VEM-AIGV-Detection"
+Issues = "https://github.com/zxypa/VEM-AIGV-Detection/issues"
+
+[project.optional-dependencies]
+test = ["pytest>=8,<9"]
+
+[tool.setuptools.packages.find]
+include = ["metacalib_stal*"]
+exclude = ["configs*", "docs*", "examples*", "scripts*", "tests*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

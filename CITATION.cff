@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the VEM manuscript and repository."
+type: software
+title: "VEM: Source-Generator-Guided Video Evidence Modeling"
+version: 0.1.0
+date-released: 2026-07-19
+license: MIT
+authors:
+  - family-names: Zhu
+    given-names: Xiangyuan
+repository-code: "https://github.com/zxypa/VEM-AIGV-Detection"
+url: "https://github.com/zxypa/VEM-AIGV-Detection"
+keywords:
+  - AI-generated video detection
+  - video evidence modeling
+  - source-generator generalization
+  - leave-one-generator-out
+  - frozen detector
+abstract: >-
+  Evidence-level implementation of source-generator-guided video evidence
+  modeling for AI-generated video detection using cached frozen-detector
+  responses, source-balanced learning, hard-real-aware weighting, and
+  base-prior-anchored fusion.
+preferred-citation:
+  type: article
+  title: "Source-Generator-Guided Video Evidence Modeling for AI-Generated Video Detection"
+  authors:
+    - family-names: Zhu
+      given-names: Xiangyuan
+  year: 2026

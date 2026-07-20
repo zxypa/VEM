@@ -1,0 +1,5 @@
+dataset: toy
+evidence_csv: examples/sample_feature_schema.csv
+output_dir: outputs/toy
+seed: 42
+
