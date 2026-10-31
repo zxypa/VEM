@@ -1,7 +1,5 @@
 # VEM: Source-Generator-Guided Video Evidence Modeling
 
-Official evidence-level implementation for the paper **“Source-Generator-Guided Video Evidence Modeling for AI-Generated Video Detection.”**
-
 VEM operates on cached responses from a frozen video evidence extractor. It organizes the cached signals into multi-cue evidence, applies source-balanced and hard-real-aware learning under a leave-one-generator-out (LOGO) protocol, and combines the learned evidence score with a frozen base prior through conservative anchored fusion.
 
 > **Repository scope.** This release contains the VEM evidence-modeling and evaluation code. It does not redistribute benchmark videos, benchmark-specific cached evidence, third-party detector weights, or pretrained backbone weights.
